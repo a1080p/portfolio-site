@@ -41,7 +41,6 @@ export interface CaseStudy {
   eyebrow?: string;
   headline?: string;
   status?: string;
-  stats?: { value: string; label: string }[];
   roles?: string[];
   stack?: string[];
 }
@@ -55,12 +54,6 @@ export const caseStudies: Record<string, CaseStudy> = {
     overview: 'Logo idents for Apostrophe, a Louisville creative studio that makes promos and campaigns for networks like Peacock and Paramount. Each ident brings the Apostrophe logo to life in its own world: a balloon that inflates for the studio\'s second birthday, and a vinyl record spinning up a soundtrack promo. I came up with the ideas and was responsible for bringing them to life.',
     heroImage: '/apostrophe-idents/vinyl-poster.jpg',
     status: 'Freelance motion designer · Apostrophe',
-    stats: [
-      { value: '02', label: 'Logo idents, concept to final' },
-      { value: 'Blender', label: 'Physics & simulation' },
-      { value: '10.7s', label: 'Balloon ident' },
-      { value: '22.5s', label: 'Vinyl ident' },
-    ],
     roles: ['Concept', 'Storyboarding', 'Art Direction', '3D Animation', 'Simulation'],
     stack: ['Blender', 'Physics Simulation', '3D Animation'],
     sections: [
@@ -115,12 +108,6 @@ export const caseStudies: Record<string, CaseStudy> = {
     overview: 'Dither Dog turns any photo, video, or GIF into pixel-precise art, with dozens of dithering algorithms and color palettes rendered entirely in the browser. It was my first fully designed and deployed web application, and I have kept growing it since: what started as a single-image filter is now a full processing tool with presets, video support, and guides.',
     heroImage: '/Dither dog thumbnail.png',
     status: 'Live at ditherdog.tech',
-    stats: [
-      { value: '28', label: 'Dither algorithms' },
-      { value: '23', label: 'Color palettes' },
-      { value: '350', label: 'Peak users' },
-      { value: '100%', label: 'Client-side' },
-    ],
     roles: ['Product Design', 'UI / UX', 'Front-End Development', 'Project Management', 'Brand'],
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Canvas API', 'Vercel', 'Claude Code'],
     sections: [
@@ -209,12 +196,6 @@ export const caseStudies: Record<string, CaseStudy> = {
     overview: 'Iron Pillar began as a UX research and design project and became a real iOS app that I designed, built, and shipped to the App Store on my own. It follows a real program, shows proper form for every lift, and turns consistency into weekly goals, XP, and ranks from Bronze IV to Pillar. As the sole developer, I owned everything: research, UX and UI, brand, mobile and backend engineering, the marketing site, App Store submission, and project management.',
     heroImage: '/iron-pillar/slide-01.png',
     status: 'Live on the App Store · v1.1 Iron redesign',
-    stats: [
-      { value: '1', label: 'Developer, start to finish' },
-      { value: '22', label: 'Ranks across 7 tiers' },
-      { value: '51', label: 'Badges across 8 groups' },
-      { value: '279', label: 'Commits in 3 months' },
-    ],
     roles: ['UX Research', 'UI / UX Design', 'Brand', 'iOS Development', 'Backend', 'Project Management'],
     stack: ['React Native', 'Expo', 'TypeScript', 'Firebase', 'Cloud Functions', 'RevenueCat', 'HealthKit', 'Live Activities', 'EAS Build', 'Claude Code'],
     sections: [
@@ -342,12 +323,6 @@ export const caseStudies: Record<string, CaseStudy> = {
     overview: 'An interactive digital platform for Whiskey Thief Distilling Co. that puts the bourbon, cocktail, and food menus, a tour guide, and the distillery\'s story one QR scan away. The design had to feel as handcrafted as the spirits while staying fast and readable in a dim, busy tasting room.',
     heroImage: '/whiskey-thief-thumbnail.png',
     status: 'Class project · Presented to the owner',
-    stats: [
-      { value: '3', label: 'Menus: spirits, cocktails, food' },
-      { value: '5', label: 'Step visitor journey' },
-      { value: '5', label: 'Visitor outcomes designed for' },
-      { value: 'QR', label: 'Scan-to-open, no download' },
-    ],
     roles: ['UX Research', 'UX Strategy', 'UI Design', 'Visual Identity', 'Prototyping'],
     stack: ['Figma', 'Mobile Web', 'QR Access', 'User Journeys'],
     sections: [
@@ -419,12 +394,6 @@ export const caseStudies: Record<string, CaseStudy> = {
     overview: 'A one-minute product film for Daker, a startup building a communication and compliance platform for Medicaid home care agencies. The film sets up the pressure the industry is under, introduces Daker, and walks through the product, for an audience of both investors and the agencies who would use it every day.',
     heroImage: '/daker-promo/poster.jpg',
     status: 'Client work · Pitch & investor film',
-    stats: [
-      { value: '1:02', label: 'Runtime, problem to call to action' },
-      { value: 'AE + 3D', label: 'After Effects & Blender' },
-      { value: '2', label: 'Audiences: investors & agencies' },
-      { value: '4K', label: 'Final delivery' },
-    ],
     roles: ['Creative Direction', 'Motion Design', 'Kinetic Typography', 'UI Animation', 'Editing'],
     stack: ['After Effects', 'Blender', 'Premiere Pro'],
     sections: [
@@ -506,12 +475,6 @@ export const caseStudies: Record<string, CaseStudy> = {
     overview: 'A personal 3D motion design case study built entirely in Blender, exploring luxury fragrance commercial aesthetics inspired by the Machine Gun Kelly x Dossier collaboration. It pushes photorealistic glass, fluid simulation, and cinematic lighting to capture the rebellious elegance of a high-end perfume spot.',
     heroImage: '/MGK x Dossier Thumbnail.png',
     status: 'Personal project · Not affiliated with MGK or Dossier',
-    stats: [
-      { value: 'Blender', label: 'Modeled, lit & rendered' },
-      { value: 'Cycles', label: 'Photoreal glass & liquid' },
-      { value: 'Mantaflow', label: 'Fluid simulation' },
-      { value: '15–20 hrs', label: 'Concept to final render' },
-    ],
     roles: ['Art Direction', '3D Modeling', 'Lighting', 'Simulation', 'Animation', 'Compositing'],
     stack: ['Blender 5.0', 'Cycles', 'Mantaflow', 'Geometry Nodes', 'After Effects'],
     sections: [

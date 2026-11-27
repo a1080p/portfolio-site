@@ -162,15 +162,12 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
 /* Iron Pillar: 1px hairlines between sections, like the app's dividers */
 .pt--iron-pillar .pt-plate { border-top: 1px solid var(--pt-line); }
 
-/* Graphite panel with corner brackets, like the app's Home cards */
-.pt--iron-pillar .pt-stats,
+/* Corner brackets on framed media, like the app's Home cards */
 .pt--iron-pillar .pt-media {
   --ip-tick: var(--ip-border);
   position: relative;
 }
 
-.pt--iron-pillar .pt-stats::before,
-.pt--iron-pillar .pt-stats::after,
 .pt--iron-pillar .pt-media::before,
 .pt--iron-pillar .pt-media::after {
   content: '';
@@ -188,27 +185,12 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
   background-repeat: no-repeat;
 }
 
-.pt--iron-pillar .pt-stats::before,
 .pt--iron-pillar .pt-media::before { top: -1px; }
 
-.pt--iron-pillar .pt-stats::after,
 .pt--iron-pillar .pt-media::after { bottom: -1px; transform: scaleY(-1); }
 
 /* The hero frame is the one that matters: ember brackets, like the Today card */
 .pt--iron-pillar section:first-of-type .pt-media { --ip-tick: var(--ip-ember); }
-
-.pt--iron-pillar .pt-stats {
-  margin-block: 40px;
-  padding-inline: 24px;
-  background: var(--pt-surface);
-}
-
-.pt--iron-pillar .pt-stat-value {
-  font-weight: 800;
-  font-stretch: 112%;
-  letter-spacing: -0.03em;
-  font-variant-numeric: tabular-nums;
-}
 
 /* Buttons: one white action, outlined secondaries, square corners */
 .pt--iron-pillar .pt-btn { border-radius: 0; }
@@ -375,18 +357,6 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
 }
 
 .pt--dither-dog .pt-status::before { border-radius: 0; }
-
-/* ---------- Stats ---------- */
-
-.pt-stat-value {
-  font-family: var(--pt-display);
-  font-weight: 900;
-  font-size: clamp(2.5rem, 6vw, 3.75rem);
-  line-height: 1;
-  color: var(--pt-ink);
-}
-
-.pt--dither-dog .pt-stat:last-child .pt-stat-value { color: var(--pt-accent); }
 
 /* ---------- Lists ---------- */
 
@@ -769,14 +739,6 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
 
 .pt--mgk-dossier .pt-btn { font-size: 0.75rem; font-weight: 600; }
 
-.pt--mgk-dossier .pt-stat-value {
-  font-weight: 400;
-  font-style: italic;
-  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
-}
-
-.pt--mgk-dossier .pt-stat:first-child .pt-stat-value { color: var(--pt-accent); }
-
 .pt--mgk-dossier .pt-bullets li::before {
   content: '—';
   position: absolute;
@@ -864,8 +826,6 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
   border-color: rgba(196, 71, 42, 0.5);
 }
 
-.pt--whiskey-thief .pt-stat-value { font-weight: 700; }
-.pt--whiskey-thief .pt-stat:first-child .pt-stat-value { color: var(--pt-accent); }
 
 .pt--whiskey-thief .pt-bullets li::before {
   content: '✦';
@@ -1179,8 +1139,6 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
 
 .pt--apostrophe .pt-chip { background: #fff; }
 
-.pt--apostrophe .pt-stat-value { font-weight: 900; font-size: clamp(1.875rem, 4vw, 3rem); }
-.pt--apostrophe .pt-stat:first-child .pt-stat-value { color: var(--pt-accent); }
 
 .pt--apostrophe .pt-bullets li::before {
   content: '';
@@ -1347,18 +1305,6 @@ body:has(.pt) footer { background-color: rgb(251, 250, 248); }
   background: var(--pt-accent);
 }
 
-/* Stats on a navy card, like the film's title card */
-.pt--daker .pt-stats {
-  margin-block: 28px;
-  padding-inline: 24px;
-  border-radius: var(--pt-radius);
-  background: var(--pt-accent);
-  color: #ffffff;
-}
-
-.pt--daker .pt-stats > div { border-color: rgba(255, 255, 255, 0.2); }
-.pt--daker .pt-stats .pt-stat-value { color: #ffffff; font-weight: 700; letter-spacing: -0.03em; font-size: clamp(1.875rem, 4vw, 3rem); }
-.pt--daker .pt-stats .pt-muted { color: rgba(255, 255, 255, 0.8); }
 
 /* Media sits like a screen on a laptop: soft shadow, no hard border */
 .pt--daker .pt-media {

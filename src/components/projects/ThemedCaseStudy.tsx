@@ -195,27 +195,6 @@ export function ThemedCaseStudy({ project, caseStudy }: ThemedCaseStudyProps) {
         </Container>
       </section>
 
-      {/* Stats */}
-      {caseStudy.stats && (
-        <section className="pt-plate">
-          <Container>
-            <dl className="pt-stats grid grid-cols-2 lg:grid-cols-4">
-              {caseStudy.stats.map((stat, i) => (
-                <div
-                  key={stat.label}
-                  className={`pt-stat flex flex-col-reverse justify-end py-8 sm:py-10 border-[var(--pt-line)] ${
-                    i % 2 === 1 ? 'border-l pl-5 sm:pl-6' : 'pr-4'
-                  } ${i === 2 ? 'lg:border-l lg:pl-6' : ''} ${i > 1 ? 'border-t lg:border-t-0' : ''}`}
-                >
-                  <dt className="pt-mono pt-muted text-[0.6875rem] mt-3">{stat.label}</dt>
-                  <dd className="pt-stat-value">{stat.value}</dd>
-                </div>
-              ))}
-            </dl>
-          </Container>
-        </section>
-      )}
-
       {/* Demo video */}
       {project.videoPreview && (
         <section className="pt-plate py-12 sm:py-16">
