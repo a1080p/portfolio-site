@@ -1,4 +1,5 @@
 import {
+  Archivo,
   Bodoni_Moda,
   Courier_Prime,
   Doto,
@@ -11,11 +12,20 @@ import {
 // its own voice. preload is off: every themed page imports this module, and each one
 // only uses two or three of these. The splash screen covers the brief swap.
 
-// Shared mono (Iron Pillar stats, Dither Dog UI labels)
+// Shared mono (Iron Pillar labels, Dither Dog UI labels)
 export const jetbrainsMono = JetBrains_Mono({
   subsets: ['latin'],
   weight: ['500', '700'],
   variable: '--font-project-mono',
+  display: 'swap',
+  preload: false,
+});
+
+// Iron Pillar: the app's wide, extra bold Archivo for headings and big numbers
+export const archivo = Archivo({
+  subsets: ['latin'],
+  axes: ['wdth'],
+  variable: '--font-ip-display',
   display: 'swap',
   preload: false,
 });
@@ -67,6 +77,7 @@ export const lato = Lato({
 
 export const projectFontVariables = [
   jetbrainsMono.variable,
+  archivo.variable,
   doto.variable,
   bodoniModa.variable,
   zillaSlab.variable,

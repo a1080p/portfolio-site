@@ -1,4 +1,4 @@
-/** Renders "Show up.\nStack the *days.*" with the *starred* part in the theme's accent color */
+/** Renders "Strength,\n*earned.*" with the *starred* part in the theme's accent color */
 export function AccentText({ text }: { text: string }) {
   return (
     <>

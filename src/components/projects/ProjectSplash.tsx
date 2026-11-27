@@ -75,28 +75,33 @@ function SplashContent({ theme, year }: { theme: CaseStudyTheme; year: string })
   }
 }
 
-const WEEK = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
-
 function IronPillarSplash({ year }: { year: string }) {
   return (
     <div className="ps-ip" aria-hidden="true">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="ps-ip-logo" src="/iron-pillar/logo.png" alt="" width={788} height={299} />
-      <div className="ps-ip-card">
-        <p className="ps-ip-card-label">
-          <span>Current streak</span>
-          <span>Case study · {year}</span>
+      <div className="ps-ip-brand">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="ps-ip-mark" src="/iron-pillar/mark.png" alt="" width={472} height={512} />
+        <span className="ps-ip-word">Iron Pillar</span>
+      </div>
+      <div className="ps-ip-panel">
+        <p className="ps-ip-label">
+          <span>
+            <b>01</b> / Case study
+          </span>
+          <span>{year}</span>
         </p>
-        <div className="ps-ip-week">
-          {WEEK.map((day, i) => (
-            <span key={i} className="ps-ip-day" style={{ '--i': i } as React.CSSProperties}>
-              {day}
-            </span>
+        <p className="ps-ip-line">
+          Strength, <em>earned.</em>
+        </p>
+        <div className="ps-ip-meter">
+          {Array.from({ length: 24 }, (_, i) => (
+            <span key={i} style={{ '--i': i } as React.CSSProperties} />
           ))}
         </div>
-        <div className="ps-ip-bar">
-          <span />
-        </div>
+        <p className="ps-ip-label">
+          <span>Bronze IV</span>
+          <span>Pillar</span>
+        </p>
       </div>
     </div>
   );

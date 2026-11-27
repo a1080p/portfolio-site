@@ -18,6 +18,8 @@ export interface CaseStudyLink {
   url: string;
   /** Shown as a disabled "coming soon" badge instead of a link */
   comingSoon?: boolean;
+  /** Shown as a "Download on the App Store" badge */
+  appStore?: boolean;
 }
 
 /** Projects with a theme get their own styled page and splash screen */
@@ -203,15 +205,15 @@ export const caseStudies: Record<string, CaseStudy> = {
     slug: 'iron-pillar',
     theme: 'iron-pillar',
     eyebrow: 'Workout tracker for iPhone · Solo build',
-    headline: 'Show up.\nStack the *days.*',
-    overview: 'Iron Pillar began as a UX research and design project and became a real iOS app that I designed, built, and brought to the App Store on my own. It logs any workout in seconds, tracks outdoor activity with GPS, and turns consistency into streaks, XP, levels, and badges. As the sole developer, I owned everything: research, UX and UI, brand, mobile and backend engineering, the marketing site, App Store submission, and project management.',
-    heroImage: '/iron-pillar-hero.png',
-    status: 'Heading to the App Store',
+    headline: 'Strength,\n*earned.*',
+    overview: 'Iron Pillar began as a UX research and design project and became a real iOS app that I designed, built, and shipped to the App Store on my own. It follows a real program, shows proper form for every lift, and turns consistency into weekly goals, XP, and ranks from Bronze IV to Pillar. As the sole developer, I owned everything: research, UX and UI, brand, mobile and backend engineering, the marketing site, App Store submission, and project management.',
+    heroImage: '/iron-pillar/slide-01.png',
+    status: 'Live on the App Store · v1.1 Iron redesign',
     stats: [
       { value: '1', label: 'Developer, start to finish' },
+      { value: '22', label: 'Ranks across 7 tiers' },
       { value: '51', label: 'Badges across 8 groups' },
-      { value: '59', label: 'Jira issues tracked' },
-      { value: '80+', label: 'Commits in 6 weeks' },
+      { value: '279', label: 'Commits in 3 months' },
     ],
     roles: ['UX Research', 'UI / UX Design', 'Brand', 'iOS Development', 'Backend', 'Project Management'],
     stack: ['React Native', 'Expo', 'TypeScript', 'Firebase', 'Cloud Functions', 'RevenueCat', 'HealthKit', 'Live Activities', 'EAS Build', 'Claude Code'],
@@ -286,7 +288,27 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         kicker: 'Phase 05 / Ship',
         title: 'Taking it to the App Store',
-        content: 'Shipping meant everything around the code, too. I set up EAS builds and TestFlight, wrote the App Store listing and screenshots, configured subscriptions and privacy disclosures, and responded to App Review. I also designed and launched ironpillar.app, the marketing site with support, privacy, and terms pages, built around the same "pillar" layout concept as the brand.',
+        content: 'Shipping meant everything around the code, too. I set up EAS builds and TestFlight, wrote the App Store listing and screenshots, configured subscriptions and privacy disclosures, and worked through App Review until Iron Pillar went live on the App Store. I also designed and launched ironpillar.app, the marketing site with support, privacy, and terms pages.',
+      },
+      {
+        kicker: 'Phase 06 / Redesign',
+        title: 'A strong mark, a borrowed look',
+        content: 'The logo said heavy, classical, earned. The app said friendly productivity blue: cover the logo and it could have been a to-do list. For version 1.1 I redesigned the whole product to match its name, black first, sharp edges, and an instrument panel instead of a feed. Three ranked values drove every decision: Earned, Clear, and Encouraging.',
+        bullets: [
+          'Color you have to earn: ember orange appears only for streaks, XP, and personal records. Everything else is iron, graphite, and steel, so the reward is the brightest thing on screen',
+          'Numbers first: labels in small monospace capitals, values in large tabular figures, and one white button per screen so the next step is never in question',
+          'Quiet when you miss: a zero streak goes grey, not red, and progress fills segment by segment like a level meter',
+          'Role-based color tokens replaced one blue doing six jobs across 309 lines, so the whole app changed by editing a handful of values',
+          'A new bracket-pillar mark set in chalk on iron, carried through the app icon, ironpillar.app, and a four-poster campaign',
+        ],
+        gallery: [
+          { src: '/iron-pillar/slide-04.png', alt: 'Before and after: Home went from feed to flight deck', width: 1920, height: 1080 },
+          { src: '/iron-pillar/slide-03.png', alt: 'Three values, ranked', width: 1920, height: 1080 },
+          { src: '/iron-pillar/slide-05.png', alt: 'The system: iron, steel, ember', width: 1920, height: 1080 },
+          { src: '/iron-pillar/slide-06.png', alt: 'Anatomy of Home: an instrument panel', width: 1920, height: 1080 },
+          { src: '/iron-pillar/slide-09.png', alt: 'App icon: chalk on iron', width: 1920, height: 1080 },
+          { src: '/iron-pillar/posters.png', alt: 'Poster series, four 18 × 24 in posters', width: 1920, height: 1080 },
+        ],
       },
       {
         kicker: 'Project Management',
@@ -307,8 +329,8 @@ export const caseStudies: Record<string, CaseStudy> = {
       },
     ],
     externalLinks: [
+      { label: 'App Store', url: 'https://apps.apple.com/us/app/id6817053711', appStore: true },
       { label: 'Visit ironpillar.app', url: 'https://www.ironpillar.app/' },
-      { label: 'App Store', url: 'https://apps.apple.com/app/id6817053711', comingSoon: true },
       { label: 'View Pitch Deck', url: 'https://www.behance.net/gallery/236190049/Iron-Pillar-Pitch-Deck' },
     ],
   },
